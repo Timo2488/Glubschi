@@ -1,0 +1,6 @@
+.DS_Store
+build/
+dist/
+.llama/
+Resources/Signing/
+Resources/AppIcon-Original.webp
