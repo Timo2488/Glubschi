@@ -2,8 +2,6 @@
   <img src="Bilder/header.gif" alt="Glubschi: Kulleraugen, die dem Mauszeiger nachschauen und dabei den Look wechseln" width="900">
 </p>
 
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Unterst%C3%BCtze%20das%20Projekt-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/timo2488)
-
 <p align="center">
   <b>Kulleraugen für die Menüleiste deines Macs.</b><br>
   Sie schauen dir zu, jagen deine Maus und kommentieren frech deine Tippfehler.
